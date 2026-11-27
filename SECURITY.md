@@ -16,7 +16,7 @@ and how they're handled:
 | **Global tampering** | ✅ Hardened | `window.__calculator` and `window.__sciEngine` are exposed as **frozen, read-only** facades; internal state is not reachable. |
 | **Resource exhaustion** | ⚠️ Bounded | Iterative routines (continued fractions, QR iteration, adaptive integration, root finders) have explicit iteration/recursion caps and throw rather than spin forever. Very large matrix inputs are the user's responsibility (single-threaded, O(n³)). |
 | **Data exfiltration** | ✅ N/A | No network layer. Calculation history is in-memory and cleared on page unload. |
-| **Supply-chain** | ✅ Minimal | Zero runtime dependencies; dev dependencies are pinned in `package.json` and surfaced to Dependabot. |
+| **Supply-chain** | ✅ Minimal | Zero runtime dependencies; dev dependencies are pinned in `package.json` and `package-lock.json` and reviewed manually. |
 
 ## Data handling
 

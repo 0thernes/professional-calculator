@@ -1,0 +1,116 @@
+# Project manifest for the Build Standard for LLMs v1.2.0.
+standard: "1.2.0"
+name: "professional-calculator"
+description: "Zero-dependency scientific computing engine (28 math modules) and interactive browser workstation."
+owner: "0thernes"
+year: "2026"
+project_type: web-app
+stack: [node]
+flags:
+  public: true
+  package: true
+  visual: true
+  ui: true
+  native: false
+  ai: false
+  personal_data: false
+  service: false
+  deployed: true
+  api: true
+  perf: true
+  concurrent: false
+  numeric: true
+  experimental: false
+  ml: false
+  formal: false
+items:
+  A01: {status: done, evidence: "README.md"}
+  A02: {status: done, evidence: "README.md"}
+  A03: {status: done, evidence: "README.md"}
+  A04: {status: done, evidence: "README.md"}
+  A05: {status: todo, note: "Add screenshot or GIF of interactive workstation to README"}
+  A06: {status: done, evidence: "LICENSE", note: "Owner-only dilemma: copyright line references legacy LLC name"}
+  A07: {status: done, evidence: "CHANGELOG.md"}
+  A08: {status: done, evidence: "VERSION"}
+  A09: {status: done, evidence: "tests/e2e.test.js"}
+  A10: {status: done, evidence: ".github/workflows/ci.yml"}
+  A11: {status: todo, note: "No git tag release workflow yet"}
+  A12: {status: done, evidence: ".gitignore"}
+  A13: {status: todo, note: "Missing .gitattributes and .editorconfig"}
+  A14: {status: done, evidence: "CONTRIBUTING.md"}
+  A15: {status: todo}
+  A16: {status: done, evidence: "SECURITY.md"}
+  A17: {status: todo}
+  A18: {status: done, evidence: ".github/ISSUE_TEMPLATE/numerical_bug.md"}
+  A19: {status: done, note: "GitHub About description set"}
+  A20: {status: done, evidence: "docs/ARCHITECTURE.md"}
+  A21: {status: todo}
+  A22: {status: done, evidence: "CITATION.cff"}
+  A23: {status: done}
+  A24: {status: done}
+  A25: {status: todo, note: "CI runs ubuntu-latest across Node 20/22/24; verified locally on Windows"}
+  A26: {status: todo}
+  A27: {status: done, evidence: ".github/workflows/pages.yml"}
+  A28: {status: done, evidence: "package.json"}
+  A29: {status: done, evidence: "ROADMAP.md"}
+  A30: {status: todo}
+  A31: {status: partial, evidence: "package.json", note: "npm scripts present; no justfile/Makefile"}
+  A32: {status: done, evidence: "AGENTS.md"}
+  A33: {status: n/a, note: "Zero-config client-side app"}
+  A34: {status: n/a, note: "Client-side static app, not a backend service"}
+  A35: {status: todo}
+  A36: {status: partial, evidence: ".github/workflows/pages.yml"}
+  A37: {status: partial, evidence: "bench/bench.js"}
+  A38: {status: partial, evidence: "package.json", note: "jest-axe accessibility tests included; English-only UI"}
+  A39: {status: n/a, note: "Zero runtime dependencies"}
+  A40: {status: n/a, note: "Does not call or ship an AI model"}
+  A41: {status: todo}
+  A42: {status: partial, evidence: "README.md"}
+  A43: {status: todo}
+  A44: {status: partial, evidence: "DOCUMENTATION.md"}
+  A45: {status: n/a, note: "No personal data collected or persisted outside memory"}
+  B01: {status: done, evidence: "REPLICATION.md"}
+  B02: {status: done, evidence: "package-lock.json"}
+  B03: {status: done, evidence: "tests/math/random.test.js"}
+  B04: {status: done, evidence: "CLAIMS.md"}
+  B05: {status: done, evidence: "tests/e2e.test.js"}
+  B06: {status: done, evidence: "tests/math/parser.test.js"}
+  B07: {status: done, evidence: "tests/math/properties.test.js"}
+  B08: {status: todo}
+  B09: {status: done, evidence: "tests/engine.test.js"}
+  B10: {status: partial, evidence: "tests/math/properties.test.js", note: "Algebraic property assertions without fast-check shrinking"}
+  B11: {status: partial, evidence: "tests/math/decomposition.test.js"}
+  B12: {status: partial, evidence: "tests/graphlab.test.js"}
+  B13: {status: todo}
+  B14: {status: partial, evidence: "tests/math/properties.test.js"}
+  B15: {status: n/a, note: "Pure JavaScript, no native code"}
+  B16: {status: n/a, note: "Pure JavaScript, no native code"}
+  B17: {status: done, evidence: "eslint.config.js"}
+  B18: {status: done, evidence: "tsconfig.json"}
+  B19: {status: n/a, note: "Single-threaded engine"}
+  B20: {status: done, evidence: "tests/math/properties.test.js"}
+  B21: {status: n/a, note: "Not a backend service"}
+  B22: {status: n/a, note: "Numerical JS library"}
+  B23: {status: n/a, note: "Numerical JS library"}
+  B24: {status: n/a, note: "Numerical JS library"}
+  B25: {status: n/a, note: "Numerical JS library"}
+  B26: {status: partial, evidence: "bench/bench.js", note: "Runnable benchmark script; add dedicated BENCHMARKS.md with medians/spread"}
+  B27: {status: partial, evidence: ".github/workflows/ci.yml"}
+  B28: {status: n/a, note: "No experimental claims"}
+  B29: {status: n/a, note: "No experimental claims"}
+  B30: {status: n/a, note: "No experimental claims"}
+  B31: {status: n/a, note: "No experimental claims"}
+  B32: {status: n/a, note: "No experimental claims"}
+  B33: {status: n/a, note: "No ML model"}
+  B34: {status: n/a, note: "No generative AI calls"}
+  B35: {status: todo}
+  B36: {status: partial, evidence: "SECURITY.md"}
+  B37: {status: todo}
+  B38: {status: todo}
+  B39: {status: n/a, note: "No experimental dataset"}
+  B40: {status: done, evidence: "docs/AUDIT.md"}
+  B41: {status: done, evidence: "LIMITATIONS.md"}
+  B42: {status: done, evidence: "CLAIMS.md"}
+  B43: {status: done, evidence: "REPLICATION.md"}
+  B44: {status: done, evidence: "REPLICATION.md"}
+  B45: {status: todo}

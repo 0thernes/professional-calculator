@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Professional Calculator — Scientific Engine & Workstation"
+abstract: "Zero-dependency scientific computing engine (28 math modules) and interactive browser workstation with 48 calculators, 2D/3D grapher, physics/quantum simulation lab, and 617-entry study atlas."
+type: software
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+    email: "0_0@0thernes.art"
+version: "3.25.0"
+date-released: "2026-06-19"
+license-url: "https://github.com/0thernes/professional-calculator/blob/main/LICENSE"
+repository-code: "https://github.com/0thernes/professional-calculator"
+url: "https://0thernes.github.io/professional-calculator/"

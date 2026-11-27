@@ -326,4 +326,4 @@ Where it competes: correctness you can audit, zero install/runtime deps, instant
 
 ## License
 
-**Proprietary — All Rights Reserved.** Copyright © 2026 0thernes (0thernes LLC). This is **not** open-source software. No use, copying, modification, distribution, or derivative work is permitted without the copyright holder's prior written permission. See [LICENSE](LICENSE) for the full terms (patent pending; trademarks reserved).
+**Proprietary — All Rights Reserved.** Copyright © 2026 Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648); `0_0@0thernes.art`). This is **not** open-source software. No use, copying, modification, distribution, or derivative work is permitted without the copyright holder's prior written permission. See [LICENSE](LICENSE) for the full terms (patent pending; trademarks reserved).
